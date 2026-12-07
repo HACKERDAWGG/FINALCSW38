@@ -1,0 +1,12 @@
+CSW 38 Final - Part 1 submission URLs
+
+Step 1:
+https://hackerdawgg.github.io/CSW38FINAL/S1_Semantics.htm
+
+Step 2:
+https://hackerdawgg.github.io/CSW38FINAL/S2_Linked.htm
+
+Extra Credit:
+https://hackerdawgg.github.io/CSW38FINAL/EC_linked.htm
+
+These URLs will work after the files in this ZIP are uploaded to the root of the existing CSW38FINAL GitHub repository and GitHub Pages republishes the site.
